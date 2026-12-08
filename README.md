@@ -1,4 +1,4 @@
-# Hey, I'm Aaditya (Muku) 👋
+# Hey, I'm Aaditya Muku 👋
 
 Computer Science student at Manipal University Jaipur (IoT & Intelligent Systems), building practical AI automation and software that solves real problems.
 
