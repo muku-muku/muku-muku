@@ -11,10 +11,10 @@ Computer Science student at Manipal University Jaipur (IoT & Intelligent Systems
 ## Featured projects
 | Project | What it does |
 --
-| [SalesPilot AI](link) | AI-powered sales agent that [one line] |
-| [FrontDesk AI](link) | AI receptionist that [one line] |
-| [Moodify](link) | Full-stack app that [one line] |
-| [ESP32 Morse Translator](link) | Decodes Morse code to text on an ESP32 |
+| [SalesPilot AI] | AI-powered sales agent that handles all outgoing sale leads and converts them into actual customers |
+| [FrontDesk AI] | 24x7 AI voice receptionist that answers incoming calls, understands what the caller needs, and books appointments automatically |
+| [Moodify] | Full-stack wellness app with secure login, mood charts, and personalised AI-powered tips and affirmations |
+| [ESP32 Morse Translator] | Decodes Morse code to text on an ESP32 |
 
 ## Tech stack
 **Languages:** Python · C++ · JavaScript · Java
